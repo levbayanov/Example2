@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Birds</string>
+    <string name="app_start">Start</string>
+    <string name="app_exit">Exit</string>
+    <string name="btn_game_back">Back</string>
+
+</resources>
